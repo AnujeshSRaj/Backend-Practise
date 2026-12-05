@@ -1,0 +1,24 @@
+{
+  "name": "backend-smaple",
+  "version": "1.0.0",
+  "description": "a backend setup practise by Anujesh",
+  "keywords": [
+    "backend",
+    "setup"
+  ],
+  "homepage": "https://github.com/AnujeshSRaj/Backend-Practise#readme",
+  "bugs": {
+    "url": "https://github.com/AnujeshSRaj/Backend-Practise/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnujeshSRaj/Backend-Practise.git"
+  },
+  "license": "ISC",
+  "author": "Anujesh",
+  "type": "commonjs",
+  "main": "sample.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
