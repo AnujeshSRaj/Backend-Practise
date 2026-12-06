@@ -11,8 +11,8 @@ constructor(
  this.message = message ; 
  this.success = false ;  
  this.errors = this.errors ; 
-if( statck){
- this.stack = statck ; 
+if( stack){
+ this.stack = stack ; 
 }else{
 Error.captureStackTrace(targetObject)
 }
